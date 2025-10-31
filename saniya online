@@ -1,0 +1,27 @@
+            <h3><i class="fas fa-shopping-cart"></i> Other Online Services (All Related)</h3>
+            <ul>
+                <li><strong>Online Shopping Assistance:</strong> Help with e-commerce sites like Amazon, Flipkart – order placement and tracking.</li>
+                <li><strong>E-Ticketing:</strong> Book train, bus, or flight tickets online.</li>
+                <li><strong>Digital Marketing & Ads:</strong> Set up social media accounts or run online ads for businesses.</li>
+                <li><strong>Online Education & Courses:</strong> Access to online learning platforms and enrollments.</li>
+                <li><strong>All Services Fully Online:</strong> From applications to payments, we handle everything digitally with 100% working systems!</li>
+            </ul>
+        </div>
+        <p>For online bookings, virtual consultations, or remote support, contact us below. All services are secure and compliant.</p>
+    </section>
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p><i class="fas fa-map-marker-alt"></i> Address: Old Rajuali Bus Stand, Shahansha Complex, Near Union Bank, Nawada, Bihar - 805110<br><i class="fas fa-envelope"></i> Email: saniyaonline0786@gmail.com<br><i class="fas fa-phone"></i> Phone: 8789185081<br><i class="fas fa-clock"></i> Hours: 24/7 (Online Support Available)</p>
+        <form action="#" method="post">
+            <label for="name"><i class="fas fa-user"></i> Name:</label><br>
+            <input type="text" id="name" name="name" required><br>
+            <label for="message"><i class="fas fa-comment"></i> Message:</label><br>
+            <textarea id="message" name="message" required></textarea><br>
+            <input type="submit" value="Send Message">
+        </form>
+    </section>
+    <footer>
+        <p>&copy; 2023 Saniya Online. All rights reserved. Services subject to government regulations. <i class="fas fa-map-marker-alt"></i> Address: Old Rajuali Bus Stand, Shahansha Complex, Near Union Bank, Nawada, Bihar - 805110 | <i class="fas fa-envelope"></i> saniyaonline0786@gmail.com | <i class="fas fa-phone"></i> 8789185081</p>
+    </footer>
+</body>
+</html>
